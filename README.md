@@ -1,6 +1,6 @@
 # 3D Roller Coaster Simulation
 
-<img width="1000" height="620" alt="orbit_hills" src="https://github.com/user-attachments/assets/065cb090-9ac1-484f-a28d-95e16bfa5a5f" />
+![Classic Hills orbit view](orbit_hills.png)
 
 *Classic Hills track, orbit camera.*
 
@@ -62,15 +62,13 @@ Recorded measurements in `results.csv`: energy drift without friction over 10 la
 
 ## Simulation gallery
 
-| Chase camera — Loop the Loop | Chase camera — Classic Hills |
+| Chase camera — Loop the Loop | Overhead camera — Classic Hills |
 |---|---|
-| <img width="1000" height="620" alt="chase_loop" src="https://github.com/user-attachments/assets/2ac8ecce-5b73-4b07-820e-ce90b31de74e" />
-|<img width="1000" height="620" alt="chase_hills" src="https://github.com/user-attachments/assets/650e85c7-1949-421b-85ed-fbafff37b7b8" />|
+| ![Loop track](chase_loop.png) | ![Overhead view](overhead_hills.png) |
 
-| Overhead camera — Classic Hills | Rider camera — Mountain Peak |
-|---|---|
-| <img width="1000" height="620" alt="overhead_hills" src="https://github.com/user-attachments/assets/5d5a300c-1ef1-4276-a731-20f0b3969207" />
- | <img width="1000" height="620" alt="rider_mountain" src="https://github.com/user-attachments/assets/5cad284e-1413-4041-8b9c-41d4a18e2764" />|
+### Rider camera — Mountain Peak
+
+![Rider view](rider_mountain.png)
 
 ## Declarations
 
